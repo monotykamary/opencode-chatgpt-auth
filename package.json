@@ -1,0 +1,10 @@
+{
+  "name": "opencode-chatgpt-auth",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "index.mjs",
+  "license": "MIT",
+  "dependencies": {
+    "@openauthjs/openauth": "^0.1.0"
+  }
+}
